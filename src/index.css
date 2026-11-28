@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { background: #08090B; color: #F5F5F3; font-family: Inter, system-ui, sans-serif; }
+::selection { background: #C7A46A; color: #08090B; }
+::-webkit-scrollbar { width: 9px; }
+::-webkit-scrollbar-track { background: #111216; }
+::-webkit-scrollbar-thumb { background: #2a2d33; }
+::-webkit-scrollbar-thumb:hover { background: #C7A46A; }
+
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.animate-marquee { animation: marquee 32s linear infinite; }
+@keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+.animate-floaty { animation: floaty 5s ease-in-out infinite; }
+@keyframes scrolldot { 0% { transform: translateY(0); opacity: 1; } 70% { transform: translateY(14px); opacity: 0; } 100% { transform: translateY(0); opacity: 0; } }
+.animate-scrolldot { animation: scrolldot 1.8s ease-in-out infinite; }
+
+input[type='range'] { accent-color: #C7A46A; }
+select, input, textarea { color-scheme: dark; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
